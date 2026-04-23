@@ -1,0 +1,101 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="AccommodationForm.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="accomodation.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="admindash.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AdminPaymentReviewForm.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="BrowseEventsForm.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="BrowseSponsorshipForm.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="CreateEventForm.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="EventManage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="IndividualRegistrationForm.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="JudgesPanel.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="LeaderboardForm.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ManageEventsForm.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="ManageVenuesForm.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="MyContractsUserControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="MyRegistrationsForm.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="organizerdashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="PartcipantDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ParticipantScheduleForm.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Payments.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="PaymentsForm.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="PayReceiptForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="RegisterChoiceDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Reports.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="SponsorDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="SponsorPaymentsForm.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="SponsorshipContractForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Sponsorships.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="TeamRegistrationForm.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="usermanage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="viewreports.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="ViewScheduleControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
