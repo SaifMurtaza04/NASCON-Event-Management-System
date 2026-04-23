@@ -1,3 +1,8 @@
+## NASCON Event Management System
+
+A full-featured desktop application for end-to-end management of large-scale tech festivals and competitions. Built with C# Windows Forms and SQL Server.
+
+
 📌 Project Overview
 Running a national-scale tech event means coordinating hundreds of participants, multiple competitions, judges, sponsors, venues, and accommodations — simultaneously.
 The NASCON Event Management System digitalizes and centralizes this entire workflow through a role-based desktop application. From participant registration and payment verification to judge scoring, sponsorship contracts, and accommodation booking — everything is handled through a unified, database-driven interface.
